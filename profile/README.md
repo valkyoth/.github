@@ -8,5 +8,5 @@
 | [cloud-sdk](https://github.com/valkyoth/cloud-sdk) | ✅ Ready to use |
 | [fluxheim](https://github.com/valkyoth/fluxheim) | ✅ Ready to use |
 | [hashavatar](https://github.com/valkyoth/hashavatar) | ✅ Ready to use |
-| [openbao-rust-crate](https://github.com/valkyoth/openbao-rust-crate) | ✅ Ready to use |
+| [openbao-sdk](https://github.com/valkyoth/openbao-sdk) | ✅ Ready to use |
 | [sanitization](https://github.com/valkyoth/sanitization) | ✅ Ready to use |
